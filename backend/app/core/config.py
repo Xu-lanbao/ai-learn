@@ -68,7 +68,7 @@ class Settings(BaseSettings):
     mysql_port: int = 3306
     mysql_user: str = "root"
     mysql_password: str = "123456"
-    mysql_database: str = "yu_ai_learn"
+    mysql_database: str = "ai_learn"
     mysql_charset: str = "utf8mb4"
     mysql_pool_minsize: int = 1
     mysql_pool_maxsize: int = 10
